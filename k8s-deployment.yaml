@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: welcome-dep
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      apps: welcome-lab
+  template:
+    metadata:
+      labels:
+        apps: welcome-lab
+    spec:
+      containers:
+        - name: welcome-con
+          image: welcome-img:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8080
