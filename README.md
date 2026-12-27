@@ -35,6 +35,8 @@ In this appliation we demonstrated the kubernetes deployment and service objects
 
 #### IntelliJ
 We have to generate an Identity Token in JFrog from Profile settings which we set as environment variable in our maven settings for deploy lifecycle.
+![img_5.png](img_5.png)
+
 ![img_3.png](img_3.png)
 
 #### JFrog
